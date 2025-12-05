@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,116&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'NeueMontreal';
+  src: url('/fonts/NeueMontreal-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NeueMontreal';
+  src: url('/fonts/NeueMontreal-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@theme {
+  --font-family: 'NeueMontreal', 'Apple Color Emoji',sans-serif;
+  --font-title:'Bagel Fat One', 'NeueMontreal',sans-serif;
+  --font-subtitle:'Kumbh Sans', 'NeueMontreal',sans-serif;
+  --color-primary: #1E5EBE;
+  --color-primary-dark:#101C38;
+  --color-secondary: #D0A045;
+  --color-accent-1: #CBF9EA;
+  --color-accent-2: #5995FF;
+  --color-paragraph: #1D1D1D;
+  --breakpoint-xs: 25rem;
+  --breakpoint-3xl: 106rem;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-3px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+.animate-shake {
+  animation: shake 2s ease-in-out infinite;
+}
+
